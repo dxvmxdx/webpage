@@ -17,3 +17,14 @@ const homeHeight = home.offsetHeight;
 document.addEventListener('scroll', (e) => {
   home.style.opacity = 1 - window.scrollY / homeHeight;
 });
+
+// arrow-up 버튼 show/hide
+const arrowUpButton = document.querySelector('.arrow-up');
+
+document.addEventListener('scroll', (e) => {
+  if (window.scrollY > homeHeight / 2) {
+    arrowUpButton.style.opacity = 1;
+  } else {
+    arrowUpButton.style.opacity = 0;
+  }
+});
