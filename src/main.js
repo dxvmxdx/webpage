@@ -28,3 +28,17 @@ document.addEventListener('scroll', (e) => {
     arrowUpButton.style.opacity = 0;
   }
 });
+
+// 반응형 navbar
+const navbarMenu = document.querySelector('.header__menu');
+const navbarToggle = document.querySelector('.header__toggle');
+
+navbarToggle.addEventListener('click', (e) => {
+  navbarMenu.classList.toggle('open');
+});
+
+navbarMenu.addEventListener('click', (e) => {
+  if (e.target.matches('.header__menu__item')) {
+    navbarMenu.classList.remove('open');
+  }
+});
