@@ -9,3 +9,11 @@ document.addEventListener('scroll', (e) => {
     header.classList.remove('header--dark');
   }
 });
+
+// 페이지를 아래로 스크롤 시 home 섹션 투명하게 처리
+const home = document.querySelector('.home__container');
+const homeHeight = home.offsetHeight;
+
+document.addEventListener('scroll', (e) => {
+  home.style.opacity = 1 - window.scrollY / homeHeight;
+});
